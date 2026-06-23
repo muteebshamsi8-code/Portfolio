@@ -1,0 +1,189 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.portfolio-containner {
+  height: 15vh;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #c08552;
+}
+
+.logo {
+  color: whitesmoke;
+  margin-left: 10px;
+}
+
+.logo span {
+  color: whitesmoke;
+}
+
+.navlist li {
+  list-style: none;
+  display: inline-block;
+  padding: 10px;
+}
+
+.navlist li a {
+  color: whitesmoke;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+#icon {
+  display: none;
+}
+.fa-solid {
+  color: whitesmoke;
+  font-size: 24px;
+  margin-right: 20px;
+}
+
+.navlist li a:hover {
+  text-decoration: underline;
+  color: black;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 50px 0;
+  padding: 0 50px;
+  gap: 20px;
+}
+
+.hero-section .intro {
+  font-size: 32px;
+}
+
+.hero-section .intro span {
+  color: #c08552;
+}
+
+.hero-section h1 {
+  font-size: 40px;
+}
+
+.hero-section .content {
+  line-height: 1.5rem;
+}
+
+.btn {
+  margin-top: 20px;
+}
+
+.btn1 {
+  padding: 10px 30px;
+  border-radius: 10px;
+  color: #c08552;
+  border: 1px solid #c08552;
+}
+
+.btn2 {
+  padding: 10px 30px;
+  border-radius: 10px;
+  border: 1px solid #c08552;
+  color: #c08552;
+  margin-left: 20px;
+}
+
+.hero-section .pic {
+  flex: 2;
+  display: flex;
+  justify-content: right;
+}
+
+.hero-section img {
+  border-radius: 50%;
+  width: 550px;
+}
+
+.btn1:hover {
+  color: whitesmoke;
+  background: #c08552;
+  cursor: pointer;
+}
+
+.btn2:hover {
+  color: whitesmoke;
+  background: #c08552;
+  cursor: pointer;
+}
+
+.skills{
+  text-align: center;
+  padding: 50px 30px;
+}
+
+.skill-card {
+    display: inline-block;
+    width: 400px;
+    background-color: white;
+    border: 1px solid #f1f5f9;
+    margin: 0px 12px;
+    padding: 30px 15px;
+    border-radius: 8px;
+    vertical-align: top; 
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.03); 
+    height: 200px;
+}
+
+
+@media (max-width: 850px) {
+  .hero-section {
+    flex-direction: column-reverse;
+  }
+}
+
+@media (max-width: 1000px) {
+  .hero-section .intro {
+    font-size: 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 28px;
+  }
+
+  .btn2 {
+    margin-top: 10px;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 1150px) {
+  .hero-section img {
+    width: 400px;
+  }
+
+  @media (max-width: 450px) {
+    .hero-section img {
+      width: 300px;
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  .portfolio-containner {
+    justify-content: space-between;
+  }
+
+  .hero-section img {
+  }
+}
+
+@media (max-width: 700px) {
+  .navlist li a {
+    display: none;
+  }
+  #icon {
+    display: block;
+  }
+}
